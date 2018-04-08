@@ -29,7 +29,7 @@ On the other hand, as a grey (or opposing) piece you yourself might also be move
 Err, others might tell you that he's ehrm "royally handsome", which might be a pretty annoying reference...
 
 ## Power Base
-Incidentally, power base could be the common term for how many chessmen you command. A lone pawn has just the one piece power base, of course. The superstition could be that the green felt patch is the power base itself. (Like a soul?) Maybe that's why pawns try to jump as much as possible at first, in the belief that they'll wear down the felt less quickly that way.
+Incidentally, power base could be the common term for how many chessmen you command. A lone pawn has just the one piece power base, of course. (And it's almost completely certain that a one piece power base is all you, the player, is ever gonna get.) The superstition could be that the green felt patch is the power base itself. (Like a soul?) Maybe that's why pawns try to jump as much as possible at first, in the belief that they'll wear down the felt less quickly that way.
 (Oh no... are completely free chessmen ... "free-basing"? Probably considered extremely unhealthy.)
 
 ## Game of Life
