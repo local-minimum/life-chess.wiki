@@ -1,4 +1,4 @@
-
+<div style="position: fixed;">
 - [Plot](../wiki/plot)
   * [Plot Ideas](../wiki/plot#plot-ideas)
   * [The King is Dead](../wiki/plot#the-king-is-dead)
@@ -9,3 +9,4 @@
   * [Power Base](../wiki/plot#power-base)
   * [Game of Life](../wiki/plot#game-of-life)
 - [Appropriate Proverbs](../wiki/appropriate-proverbs)
+</div>
