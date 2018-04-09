@@ -1,4 +1,4 @@
-<style="div.gollum-markdown-content readability-sidebar box box-small {position = fixed;}">
+
 - [Plot](../wiki/plot)
   * [Plot Ideas](../wiki/plot#plot-ideas)
   * [The King is Dead](../wiki/plot#the-king-is-dead)
