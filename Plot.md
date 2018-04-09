@@ -33,4 +33,6 @@ Incidentally, power base could be the common term for how many chessmen you comm
 (Oh no... are completely free chessmen ... "free-basing"? Probably considered extremely unhealthy.)
 
 ## Game of Life
-In hypothetical very grey areas (where the dust settled for a long, long time?) pawns could be procreating in a manner akin to Conway's Game of Life... Maybe even farming somehow? Spreading something anyway.
+In hypothetical very grey areas (where the dust settled for a long, long time?), pawns procreating in a manner akin to the cellular automaton Game of Life. That is, exactly like that.
+Maybe even farming somehow? Spreading something anyway.
+(Inside my head i have this image of pawns spreading across the screen, all mumbling "i'm just a pawn in the game of life" until it bogs down your computer.(For some reason writing this thought down gave me the watermelon explosion bug-thing in oblivion but with pawns instead of watermelons, all mumbling "i'm just a pawn in the game of life" until it crashes your computer, which means I should be heading for bed, I guess.))
