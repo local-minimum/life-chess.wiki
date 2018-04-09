@@ -30,7 +30,7 @@ If, for whatever reason, you start following or working with the crazy knight, y
 
 On the other hand, as a grey (or opposing) piece you yourself might also be moved towards the knight by the great skeletal hand when he's nearby, which might be even worse for you. Probably just stay away from that damn knight unless you're really, really bored and/or have a death wish. Of course, you might easily be told by others you meet to stay away from that crazy knight, but will you listen?
 
-Err, others might tell you that he's ehrm "royally handsome", which is kind of a not-even-funny-in-swedish-level reference. (Maybe the crazy knight used to run a blog about fraternizing with Kings and Queens?)
+Err, others might tell you that he's ehrm "royally handsome", which is kind of a not-even-funny-in-swedish-level reference. (Maybe the crazy knight used to run a blog about fraternizing with royalty? Now all that's left is the Knight's Tour.)
 
 ## Power Base
 Incidentally, power base could be the common term for how many chessmen you command. A lone pawn has just the one piece power base, of course. (And it's almost completely certain that a one piece power base is all you, the player, is ever gonna get.) The superstition could be that the green felt patch is the power base itself. (Like a soul?) Maybe that's why pawns try to jump as much as possible at first, in the belief that they'll wear down the felt less quickly that way.
