@@ -1,5 +1,5 @@
 - [Plot](../wiki/plot)
-  * [Plot Ideas](../wiki/plot#plot-ideas)
+- [Plot Ideas](../wiki/plot#plot-ideas)
   * [The King is Dead](../wiki/plot#the-king-is-dead)
   * [Fog (or Dust) of War](../wiki/plot#fog--or-dust--of-war)
   * [The Other Side (of the Board)](../wiki/plot#the-other-side--of-the-board-)
