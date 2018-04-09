@@ -8,3 +8,4 @@
     + [Power Base](../wiki/plot#power-base)
     + [Game of Life](../wiki/plot#game-of-life)
 * [Appropriate Proverbs](../wiki/appropriate-proverbs)
+* [Random Inspiration](../wiki/random-inspiration)
